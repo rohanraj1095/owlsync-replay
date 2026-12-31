@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OwlSync Replay | See where your money goes.</title>
-<meta name="description" content="OwlSync Replay helps you turn bank alerts and payment receipts into a clear picture of your spending, with powerful analytics and optional AI.">
+<meta name="description" content="OwlSync Replay helps you turn bank alerts and payment receipts into a clear picture of your spending, with powerful analytics, shared expense tracking and optional AI.">
 <meta name="theme-color" content="#101d17"><meta property="og:title" content="OwlSync Replay — See where your money goes.">
 <meta property="og:description" content="An Android expense tracker designed around the way you actually pay.">
 <link rel="icon" href="owl.svg" type="image/svg+xml">
@@ -15,6 +15,7 @@
 <link rel="stylesheet" href="security.css">
 <link rel="stylesheet" href="downloads.css">
 <link rel="stylesheet" href="product-demo.css">
+<link rel="stylesheet" href="split.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -83,13 +84,37 @@
 <article class="capture-card capture-ai"><div class="capture-top"><span class="step-icon"><img src="owl.svg" alt="" width="37" height="37"></span><span class="tag">Both editions · Optional AI</span></div><h3>Just tell Owl AI</h3><p>Type a transaction in your own words. With your consent, Owl AI can prepare a draft from the phrase, with on-device parsing available as a fallback.</p><div class="capture-example ai-capture"><span class="capture-label">Illustrative quick entry</span><div class="phrase-example">“₹100 on Zepto by UPI yesterday”</div><dl class="draft-review"><div><dt>Amount</dt><dd>₹100</dd></div><div><dt>Merchant</dt><dd>Zepto</dd></div><div><dt>Type</dt><dd>Expense</dd></div><div><dt>Category*</dt><dd>Food</dd></div><div><dt>Method</dt><dd>UPI</dd></div><div><dt>Date</dt><dd>Yesterday</dd></div></dl><span class="review-label">Review before saving</span><small>*Category inferred from the recognizable merchant, not guaranteed.</small></div><p class="capture-note">Nothing in the draft is saved until you review it and choose Save transaction in the app.</p></article>
 </div></section>
 <section class="feature-section" id="features"><div class="wrap">
-<div class="section-head"><span class="eyebrow">Built around real life</span><h2>Look beyond the balance.</h2><p>A dashboard, a timeline, an AI assistant and space for the things that matter.</p></div>
+<div class="section-head"><span class="eyebrow">Built around real life</span><h2>Look beyond the balance.</h2><p>A dashboard, a timeline, shared expenses, an AI assistant and space for the things that matter.</p></div>
 <div class="feature-grid">
 <article class="feature replay"><div class="feature-text"><span class="eyebrow">Money Replay</span><h3>Watch your month unfold.</h3><p>Explore a chronological view of your payments, everyday spending and the moments that changed your monthly totals.</p></div><div class="mini-panel replay-demo"><div class="mini-top"><span>SPENDING REPLAY</span><span id="replay-date">7 DEC</span></div><strong id="replay-amount">₹1,540</strong><p>Cumulative spending · example</p><div class="bars" id="replay-bars" aria-hidden="true"></div><div class="replay-controls"><button id="replay-prev" aria-label="Previous day">‹</button><button id="replay-play" aria-label="Play spending replay">▶</button><button id="replay-next" aria-label="Next day">›</button></div></div></article>
 <article class="feature insights"><div class="feature-text"><span class="eyebrow">Insights</span><h3>Know where it goes.</h3><p>Understand spending categories, cash flow, savings progress and period changes. Category suggestions use recognized merchants and your confirmed choices, with optional AI assistance.</p></div><div class="mini-panel chart-demo"><div class="mini-top"><span>SPENDING OVERVIEW</span><span>THIS MONTH</span></div><div class="chart-ring"><div><small>Expenses</small><b>₹12.5k</b></div></div><div class="legend"><span><i></i>Groceries</span><span><i></i>Transport</span><span><i></i>Bills</span><span><i></i>Other</span></div></div></article>
 <article class="feature ai"><div class="feature-text"><span class="eyebrow">Owl AI</span><h3>Your ledger, in conversation.</h3><p>Ask questions about recorded income and spending, or describe an expense in your own words. Review AI-assisted entries and insights before acting.</p></div><div class="mini-panel ai-demo"><div class="mini-top"><span class="ai-title"><img src="owl.svg" alt="">OWL AI</span><span>EXAMPLE</span></div><div class="bubble human">₹500 on groceries today</div><div class="bubble bot"><b>Ready to review</b><span>₹500 · Expense · Groceries</span><div class="confirm-chip">Review transaction</div></div><div class="bubble human">How much did I spend this week?</div><div class="bubble bot"><b>₹2,340</b><span>Illustrative response from your ledger.</span></div></div></article>
 <article class="feature life"><div class="feature-text"><span class="eyebrow">Life</span><h3>Money connected to moments.</h3><p>Organize spending around personal milestones, capture reflections and revisit your month with a recap. Your transactions are more than numbers.</p></div><div class="mini-panel life-demo"><div class="mini-top"><span>LIFE EVENTS</span><span>EXAMPLE</span></div><div class="life-rows"><div><span class="life-icon">☀</span><div><b>Weekend trip</b><small>Travel · 4 entries</small></div><strong>₹3,450</strong></div><div><span class="life-icon lavender">⌂</span><div><b>New home setup</b><small>Personal · 2 entries</small></div><strong>₹2,180</strong></div><div><span class="life-icon peach">◉</span><div><b>Birthday dinner</b><small>Celebration · 1 entry</small></div><strong>₹900</strong></div></div><div class="recap">Your month. Your money story.<span>Monthly recap</span></div></div></article>
 </div>
+<article class="feature split-feature" id="split">
+  <div class="feature-text split-copy">
+    <span class="eyebrow">OwlSync Split</span>
+    <h3>Shared costs, without the confusion.</h3>
+    <p>From dinners to trips to household bills, keep shared expenses organized in one place.</p>
+    <ul class="split-benefits">
+      <li><i aria-hidden="true">✓</i><span><strong>Connect by OwlSync ID.</strong> Find friends who use OwlSync and manage your shared expenses together.</span></li>
+      <li><i aria-hidden="true">✓</i><span><strong>Split with friends or groups.</strong> See each person's share of the costs that belong to the split.</span></li>
+      <li><i aria-hidden="true">✓</i><span><strong>Record and confirm repayments.</strong> Keep track of what's outstanding and what has been settled.</span></li>
+    </ul>
+    <p class="split-note">OwlSync Split records shared costs and repayments. It does not transfer money, access a friend's bank messages or share your personal transaction history.</p>
+  </div>
+  <div class="mini-panel split-example" aria-label="Illustrative shared dinner split with three participants">
+    <div class="mini-top"><span>SHARED EXPENSE</span><span>EXAMPLE</span></div>
+    <div class="split-expense"><span class="split-dinner-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18M17 3c-2 3-3 6-3 10h5M19 3v18"/></svg></span><div><span class="split-group">Weekend group · Dinner</span><strong>₹900</strong><small>Paid by you · 3 equal shares</small></div></div>
+    <div class="split-rows">
+      <div><span class="split-person">Y</span><div><strong>You</strong><small>Your share</small></div><b>₹300</b></div>
+      <div><span class="split-person split-person-violet">A</span><div><strong>Friend A</strong><small class="split-status settled">Repayment confirmed</small></div><b>₹300</b></div>
+      <div><span class="split-person split-person-peach">B</span><div><strong>Friend B</strong><small class="split-status outstanding">Outstanding</small></div><b>₹300</b></div>
+    </div>
+    <div class="split-total"><span>Remaining to collect</span><strong>₹300</strong></div>
+    <div class="split-caption">Illustrative figures. Repayments are made separately.</div>
+  </div>
+</article>
 <div class="more-features"><div class="section-head"><span class="eyebrow">The essentials, too</span><h2>Small details. Big clarity.</h2></div><div class="essentials-grid">
 <article><span>₹</span><h3>Monthly budget</h3><p>Set a spending plan and check your recorded progress at a glance.</p></article>
 <article><span>⌕</span><h3>Find any payment</h3><p>Search, filter, inspect and bookmark transactions in your ledger.</p></article>
@@ -146,22 +171,22 @@
 <section id="download" class="download-section"><div class="wrap download-box download-dual">
 <div class="download-intro"><span class="eyebrow">Get OwlSync Replay</span><h2>A clearer tomorrow<br>starts with today.</h2><p>Choose your Android edition. Both are available as signed beta downloads. Both bring your payments into one personal ledger. The SMS edition adds opt-in automatic bank inbox import, where Android permits.</p></div>
 <div class="download-options">
-<article class="download-card download-option sms-option"><div class="download-card-top"><img src="owl.svg" width="58" height="58" alt=""><span class="edition-pill sms-pill">Permission required</span></div><h3>SMS edition</h3><p class="edition-subtitle">Automatic bank SMS import</p><div class="release-info">v0.17.6 · Android APK · 3.7 MB</div>
+<article class="download-card download-option sms-option"><div class="download-card-top"><img src="owl.svg" width="58" height="58" alt=""><span class="edition-pill sms-pill">Permission required</span></div><h3>SMS edition</h3><p class="edition-subtitle">Automatic bank SMS import</p><div class="release-info">v0.18.1 · Android APK · 3.7 MB</div>
 <ul class="edition-features"><li>Optional automatic import of supported bank and UPI transaction SMS.</li><li>Paste messages, import screenshots and use Owl AI quick entries.</li><li>Requires explicit restricted SMS inbox permission.</li></ul>
 <div class="edition-warning"><strong>Check device compatibility.</strong> Android or Play Protect may block fresh installation, even if updating an already-installed SMS edition works. Keep Play Protect enabled. If the SMS APK is blocked, use the Manual edition instead. No Google Play approval yet.</div>
-<a id="apk-sms-button" class="button download-button" href="downloads/OwlSync_Replay_v0.17.6_SMS.apk" download="OwlSync_Replay_v0.17.6_SMS.apk">Download SMS APK</a>
+<a id="apk-sms-button" class="button download-button" href="downloads/OwlSync_Replay_v0.18.1_SMS.apk" download="OwlSync_Replay_v0.18.1_SMS.apk">Download SMS APK</a>
 <a class="edition-guide-link" href="#sms-install">SMS installation guide</a>
-<details><summary>File verification (SHA-256)</summary><p class="release-checksum">011144f16d045b110b3a44e9c7680ae4757f229e0e7ed5032ecde72f7f7ffef8</p></details></article>
-<article class="download-card download-option manual-option"><div class="download-card-top"><img src="owl.svg" width="58" height="58" alt=""><span class="edition-pill">Without SMS inbox access</span></div><h3>Manual edition</h3><p class="edition-subtitle">Capture payments your way</p><div class="release-info">v0.17.6-manual · Android APK · 3.7 MB</div>
+<details><summary>File verification (SHA-256)</summary><p class="release-checksum">bb95a368d51f16747e112d92f18da54a06768a95fbe0f3d5584fa3e494f9b958</p></details></article>
+<article class="download-card download-option manual-option"><div class="download-card-top"><img src="owl.svg" width="58" height="58" alt=""><span class="edition-pill">Without SMS inbox access</span></div><h3>Manual edition</h3><p class="edition-subtitle">Capture payments your way</p><div class="release-info">v0.18.1-manual · Android APK · 3.7 MB</div>
 <ul class="edition-features"><li>Paste payment SMS and review imported details.</li><li>Share payment screenshots, use on-device OCR and Owl AI quick entries.</li><li>Does not request full SMS inbox access (<code>READ_SMS</code>).</li></ul>
 <div class="edition-warning manual-note"><strong>Try this edition if SMS installation is blocked.</strong> Installation remains subject to Android and device policy. Optional future bank notification imports are permission-dependent.</div>
-<a id="apk-button" class="button download-button" href="downloads/OwlSync_Replay_v0.17.6_MANUAL.apk" download="OwlSync_Replay_v0.17.6_MANUAL.apk">Download Manual APK</a>
+<a id="apk-button" class="button download-button" href="downloads/OwlSync_Replay_v0.18.1_MANUAL.apk" download="OwlSync_Replay_v0.18.1_MANUAL.apk">Download Manual APK</a>
 <a class="edition-guide-link" href="#manual-install">Manual installation guide</a>
-<details><summary>File verification (SHA-256)</summary><p class="release-checksum">d9541be12ca14585bf2a83f62ad755ab7d060adb36aeb42920a4f03e5fbe2ca4</p></details></article>
+<details><summary>File verification (SHA-256)</summary><p class="release-checksum">8e70d6561e93de7657d55550e6956390181400d67b4e4104d8d7bd51ba500ca1</p></details></article>
 </div>
-<aside class="signer-info"><div><span class="eyebrow">Download integrity</span><h3>Verify your download.</h3><p>Both 0.17.6 editions are signed with the same stable certificate. The public SHA-256 certificate fingerprint below identifies the signing certificate; each APK has its own file checksum in the download card. Matching fingerprints help verify identity and integrity, not Google Play approval or device compatibility.</p><code>04843fe18d4bbe38f88e888d0e082d9603e3cd305146d84b8e03aedc87223e10</code></div><p class="signer-warning"><strong>Moving from an older build?</strong> Android may reject updates signed by a different key. Do not remove the existing installation until you have safely exported and verified your records or confirmed account sync. If Android blocks the installation or warns you, stop; do not bypass device protections.</p></aside><div class="download-help"><div><span class="eyebrow">Installation &amp; device permissions</span><h3>Install the edition that works for you.</h3><p>Both are signed Android app packages, available here rather than through Google Play. They share the same app identity, so Android may treat switching editions as an app update. Export important records before switching.</p></div>
+<aside class="signer-info"><div><span class="eyebrow">Download integrity</span><h3>Verify your download.</h3><p>Both 0.18.1 editions are signed with the same stable certificate. The public SHA-256 certificate fingerprint below identifies the signing certificate; each APK has its own file checksum in the download card. Matching fingerprints help verify identity and integrity, not Google Play approval or device compatibility.</p><code>04843fe18d4bbe38f88e888d0e082d9603e3cd305146d84b8e03aedc87223e10</code></div><p class="signer-warning"><strong>Moving from an older build?</strong> Android may reject updates signed by a different key. Do not remove the existing installation until you have safely exported and verified your records or confirmed account sync. If Android blocks the installation or warns you, stop; do not bypass device protections.</p></aside><div class="download-help"><div><span class="eyebrow">Installation &amp; device permissions</span><h3>Install the edition that works for you.</h3><p>Both are signed Android app packages, available here rather than through Google Play. They share the same app identity, so Android may treat switching editions as an app update. Export important records before switching.</p></div>
 <div class="download-help-details"><details open id="sms-install" class="sms-install-guide"><summary>SMS edition: step-by-step installation</summary><p>The SMS edition is a signed app package that requests SMS inbox access. Android may refuse installation on some devices. Only continue if your device accepts the app without a security warning.</p>
-<ol class="install-steps"><li><strong>Download from this official OwlSync page.</strong> Choose <a href="downloads/OwlSync_Replay_v0.17.6_SMS.apk" download>Download SMS APK</a> and make sure the filename is OwlSync_Replay_v0.17.6_SMS.apk.</li>
+<ol class="install-steps"><li><strong>Download from this official OwlSync page.</strong> Choose <a href="downloads/OwlSync_Replay_v0.18.1_SMS.apk" download>Download SMS APK</a> and make sure the filename is OwlSync_Replay_v0.18.1_SMS.apk.</li>
 <li><strong>Verify the file.</strong> Check the listed SHA-256 fingerprint against your downloaded APK using a trusted local checksum tool. Inspect the publisher or app details when available. If the file is different from the published checksum or publisher is unexpected, stop.</li>
 <li><strong>Keep Google Play Protect enabled.</strong> If it was turned off, re-enable it before proceeding.</li>
 <li><strong>Open the downloaded APK.</strong> Use Android's Files or Downloads app. Check the app name, version and installer notices. If Play Protect asks to scan the APK, let the scan finish. Continue only if Android permits installation and there is no security warning. If it is blocked or flagged, do not continue.</li>

@@ -1,0 +1,41 @@
+/* OwlSync Split: consumer product explanation, using the same feature layout. */
+.split-feature{margin-top:18px;padding:clamp(22px,3.2vw,38px);grid-template-columns:1.1fr .9fr;grid-template-rows:auto;align-items:center;gap:clamp(20px,3.5vw,40px)}
+.split-copy h3{font-size:clamp(1.9rem,3.3vw,2.6rem);margin-bottom:12px}
+.split-copy>p{max-width:580px}
+.split-benefits{list-style:none;margin:22px 0;padding:0;display:grid;gap:15px}
+.split-benefits li{display:flex;align-items:flex-start;gap:10px;color:var(--muted);font-size:16px;line-height:1.6}
+.split-benefits li i{font-style:normal;flex:0 0 25px;height:25px;margin-top:2px;display:grid;place-items:center;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--green);font-size:14px;font-weight:800}
+.split-benefits strong{color:var(--ink);font-weight:750}
+.split-copy .split-note{font-size:14px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);line-height:1.55}
+.split-example{width:100%;min-width:0;margin-top:0;min-height:0;align-self:center}
+.split-expense,.split-rows>div,.split-total{display:flex;align-items:center;gap:12px}
+.split-expense{padding:3px 0 17px}
+.split-dinner-icon,.split-person{flex:none;width:43px;height:43px;display:grid;place-items:center;border-radius:13px;background:#2a4732;border:1px solid #537255;color:#c7f78f;font-weight:800}
+.split-dinner-icon{width:56px;height:56px;border-radius:16px}
+.split-dinner-icon svg{width:27px;height:27px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.split-expense>div{min-width:0}
+.split-group{display:block;font-size:14px;font-weight:700;color:var(--muted)}
+.split-expense strong{display:block;font-size:34px;line-height:1.2;letter-spacing:-1.2px}
+.split-expense small,.split-rows small{display:block;font-size:13px;color:var(--muted)}
+.split-rows{border-top:1px solid var(--line);margin-bottom:15px}
+.split-rows>div{padding:13px 0;border-bottom:1px solid var(--line);gap:10px}
+.split-rows>div>div{min-width:0;flex:1}
+.split-rows strong{font-size:14px}
+.split-rows b{font-size:16px;white-space:nowrap;color:var(--ink);margin-left:auto}
+.split-person{width:35px;height:35px;border-radius:11px;font-size:15px}
+.split-person-violet{color:#dbcaff;background:#3b3358;border-color:#685880}
+.split-person-peach{color:#ffdbb9;background:#553a27;border-color:#8a6748}
+.split-status.settled{color:#b8efab}
+.split-status.outstanding{color:#ffd4ab}
+.split-total{justify-content:space-between;padding:13px 12px;border-radius:12px;border:1px solid #3d6544;background:#20392a;font-size:14px}
+.split-total strong{font-size:23px;color:var(--green);white-space:nowrap}
+.split-caption{color:var(--muted);font-size:13px;line-height:1.5;margin-top:11px}
+[data-theme="blue"] .split-dinner-icon,[data-theme="blue"] .split-person{color:var(--plate-light);background:var(--surface-alt2);border-color:var(--line-strong)}
+[data-theme="blue"] .split-person-violet{color:#dbcaff;background:#3b3358;border-color:#685880}
+[data-theme="blue"] .split-person-peach{color:#ffdbb9;background:#503822;border-color:#8a6748}
+[data-theme="blue"] .split-status.settled{color:var(--positive)}
+[data-theme="blue"] .split-status.outstanding{color:var(--amber)}
+[data-theme="blue"] .split-total{background:var(--surface-alt);border-color:var(--line-strong)}
+[data-theme="blue"] .split-total strong{color:var(--primary-2)}
+@media(max-width:760px){.split-feature{grid-template-columns:1fr;gap:20px}.split-example{width:100%}.split-benefits{gap:12px}.split-benefits li{font-size:15px}.split-copy .split-note{font-size:14px}}
+@media(max-width:380px){.split-example{padding:14px}.split-rows>div{gap:7px}.split-rows b{font-size:14px}.split-rows small{font-size:12px}.split-total{gap:8px}.split-total strong{font-size:20px}}
