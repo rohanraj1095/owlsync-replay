@@ -1,0 +1,51 @@
+/* Self-hosted Kurale, SIL Open Font License 1.1. */
+@font-face{font-family:Kurale;src:url("fonts/Kurale-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+.hero h1 span{font-family:Kurale,Georgia,serif;font-weight:400;letter-spacing:-.045em}
+h2{font-family:Kurale,Georgia,serif;font-weight:400;letter-spacing:-.04em;line-height:1.12}
+.feature h3:not(.mini-panel h3){font-family:Kurale,Georgia,serif;font-weight:400;line-height:1.15;letter-spacing:-.035em}
+.download-box h2{line-height:1.04}
+.nav{gap:22px}.brand{order:0;flex-shrink:0}.nav-links{order:1;margin-left:auto;gap:24px}.nav-controls{order:2;display:flex;align-items:center;gap:9px}
+.theme-switch{display:inline-flex;align-items:center;gap:3px;padding:3px;border:1px solid #42604a;border-radius:10px;background:#192b20;flex:none}
+.theme-option{display:flex;align-items:center;justify-content:center;gap:5px;border:0;background:transparent;color:#b9cabb;font-size:12px;font-weight:700;cursor:pointer;border-radius:7px;padding:8px 9px;min-height:34px;white-space:nowrap}
+.theme-option i{width:10px;height:10px;border-radius:50%;background:#c7f78f;display:inline-block;box-shadow:0 0 8px #c7f78f50}
+.theme-option[data-site-theme="blue"] i{background:#4a8dff;box-shadow:0 0 8px #4a8dff50}
+.theme-option[aria-pressed="true"]{background:#365343;color:#f4f8ee}
+.theme-option:hover{color:white}
+.theme-option:focus-visible{outline-color:#cfb8ff}
+@media(max-width:1000px){.nav{gap:12px}.nav-links{gap:16px}.theme-option{padding:7px 6px}}
+@media(max-width:760px){.nav-links{margin-left:0;order:3}.nav-controls{margin-left:auto;gap:8px}.theme-option{padding:6px 7px;min-height:34px}.theme-switch{border-radius:9px}.hero h1 span{letter-spacing:-.04em}}
+@media(max-width:380px){.nav-controls{gap:5px}.theme-switch{gap:1px;padding:2px}.theme-option{font-size:11px;padding:7px 5px}.theme-option i{width:8px;height:8px}.brand{font-size:17px}.brand img{width:31px;height:31px}#nav-toggle{padding:8px}#nav-toggle i{width:19px}}
+
+/* Four capture paths, all examples are illustrative. */
+.capture-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:19px}
+.capture-grid .capture-card{padding:28px;display:flex;align-items:stretch;position:relative}
+.capture-top{display:flex;justify-content:space-between;align-items:center;gap:13px;margin-bottom:15px}
+.capture-top .step-icon{margin:0;flex-shrink:0}
+.capture-top .tag{margin:0;white-space:normal;text-align:center;line-height:1.3}
+.capture-card h3{font-family:Kurale,Georgia,serif;font-weight:400;font-size:30px;line-height:1.08;margin:3px 0 10px}
+.capture-card>p{font-size:16px;margin-bottom:18px}
+.capture-example{padding:17px;background:#101e15;border:1px solid #3a513c;border-radius:15px;display:flex;gap:9px;flex-direction:column;margin-top:auto}
+.capture-label{text-transform:uppercase;letter-spacing:1px;font-size:11px;font-weight:750;color:#b5cdad}
+.capture-flow{border:1px solid #49674a;border-radius:12px;padding:12px;display:flex;gap:12px;align-items:center;background:#1b3423;min-width:0}
+.capture-glyph{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:#caefae;color:#2f5435;flex:none;font-size:20px;font-weight:700}
+.capture-flow>div{min-width:0;flex:1}
+.capture-flow strong,.capture-flow small{display:block;line-height:1.35;overflow-wrap:anywhere}
+.capture-flow strong{font-size:14px}
+.capture-flow small{font-size:12px;color:#b4c9b5;margin-top:3px}
+.capture-flow>b{font-size:11px;color:#d5faaa;border:1px solid #547c4d;border-radius:999px;padding:4px 7px;margin-left:auto;flex:none}
+.capture-card .capture-note{font-size:13px;color:#afc3b1;margin:15px 0 0}
+.capture-example .sample-sms{border-left:2px solid #a2d982;padding:7px 10px;margin:0;font-size:13px;color:#c8d9c8;background:#1a2d21}
+.capture-grid .capture-ai{background:radial-gradient(at 98% 0,#40335e,#24233a 65%,#202b26);border-color:#685d81}
+.capture-ai .step-icon{background:#3d315b;border-color:#6a598f}
+.capture-ai .tag{background:#43375b;border-color:#6b5d8a;color:#e1d5ff}
+.capture-ai .capture-example{background:#201b30;border-color:#675b83}
+.capture-ai .capture-label{color:#d1bff4}
+.phrase-example{background:#c8b4fb;color:#252039;font-weight:750;padding:10px 12px;border-radius:10px;font-size:14px}
+.draft-review{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.draft-review>div{background:#332b48;border:1px solid #615378;border-radius:9px;padding:9px 9px}
+.draft-review dt{font-size:11px;line-height:1.2;color:#d6c8ee}
+.draft-review dd{font-size:14px;font-weight:750;color:#f3eaff;margin:4px 0 0;line-height:1.3;overflow-wrap:anywhere}
+.review-label{font-size:12px;display:inline-block;align-self:flex-start;color:#e0ceff;border:1px solid #7762a4;border-radius:999px;padding:5px 9px;font-weight:700}
+.ai-capture>small{color:#cfc0ea;font-size:11px}
+@media(max-width:760px){.capture-grid{grid-template-columns:1fr;gap:14px}.capture-grid .capture-card{padding:21px}.capture-card h3{font-size:27px}.capture-top{margin-bottom:10px}.capture-example{padding:13px}.capture-flow{gap:9px;padding:10px}.capture-glyph{width:32px;height:32px}.capture-top .tag{font-size:11px}}
+@media(max-width:360px){.capture-grid .capture-card{padding:17px}.capture-flow strong{font-size:13px}.capture-flow small{font-size:11px}.draft-review{grid-template-columns:repeat(2,minmax(0,1fr))}}
