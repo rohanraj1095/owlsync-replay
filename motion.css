@@ -1,0 +1,23 @@
+/* OwlSync motion: progressive, single-pass and independent of content visibility. */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-text .eyebrow { animation: owl-arrive .55s cubic-bezier(.2,.7,.3,1) both; }
+  .hero-text h1 { animation: owl-arrive .65s .06s cubic-bezier(.2,.7,.3,1) both; }
+  .hero-text .lead { animation: owl-arrive .65s .13s cubic-bezier(.2,.7,.3,1) both; }
+  .hero-text .actions { animation: owl-arrive .65s .21s cubic-bezier(.2,.7,.3,1) both; }
+  .owl-reveal { animation: owl-arrive .55s cubic-bezier(.2,.7,.3,1) both; }
+  @keyframes owl-arrive { from { transform: translateY(7px); } to { transform: translateY(0); } }
+  .actions a, .download-button, .capture-card, .essentials-grid article, .feature .mini-panel {
+    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .actions a:focus-visible, .download-button:focus-visible { transform: translateY(-2px); }
+  @media (hover: hover) and (pointer: fine) {
+    .actions a:hover, .download-button:hover { transform: translateY(-2px); }
+    .capture-card:hover, .essentials-grid article:hover, .feature .mini-panel:hover {
+      transform: translateY(-3px); box-shadow: 0 10px 24px #050a0740;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

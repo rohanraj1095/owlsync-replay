@@ -1,12 +1,31 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>OwlSync Replay | See where your money goes.</title>
-<meta name="description" content="OwlSync Replay helps you turn bank alerts and payment receipts into a clear picture of your spending, with powerful analytics, shared expense tracking and optional AI.">
-<meta name="theme-color" content="#101d17"><meta property="og:title" content="OwlSync Replay — See where your money goes.">
-<meta property="og:description" content="Track your expenses, split bills with friends and understand your spending with OwlSync for Android.">
-<link rel="icon" href="owl.svg" type="image/svg+xml">
+<title>OwlSync | Android Expense Tracker &amp; Bill Splitter for India</title>
+<meta name="description" content="Track bank SMS and UPI payments with permission, scan receipts, set budgets and split bills with friends. Download OwlSync for Android in India.">
+<link rel="canonical" href="https://owlsync.in/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#101d17">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OwlSync">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://owlsync.in/">
+<meta property="og:title" content="OwlSync | Android Expense Tracker &amp; Bill Splitter for India">
+<meta property="og:description" content="Track bank SMS and UPI payments with permission, scan receipts, set budgets and split bills with friends. Download OwlSync for Android in India.">
+<meta property="og:image" content="https://owlsync.in/owlsync-social.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OwlSync owl logo and See where your money goes, with expense tracking, bill splitting and Android for India.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OwlSync | Android Expense Tracker &amp; Bill Splitter for India">
+<meta name="twitter:description" content="Track bank SMS and UPI payments with permission, scan receipts, set budgets and split bills with friends. Download OwlSync for Android in India.">
+<meta name="twitter:image" content="https://owlsync.in/owlsync-social.png">
+<meta name="twitter:image:alt" content="OwlSync owl logo and See where your money goes.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://owlsync.in/#website","url":"https://owlsync.in/","name":"OwlSync","alternateName":"OwlSync Replay","inLanguage":"en-IN"},{"@type":"MobileApplication","@id":"https://owlsync.in/#app","name":"OwlSync","url":"https://owlsync.in/","description":"Track bank SMS and UPI payments with permission, scan receipts, set budgets and split bills with friends. Download OwlSync for Android in India.","applicationCategory":"FinanceApplication","operatingSystem":"Android","image":"https://owlsync.in/owlsync-social.png","featureList":["Supported bank and UPI transaction SMS import with permission (SMS edition)","Receipt screenshot import and manual tracking","Spending categories, monthly budgets and cash-flow insights","Bill splitting and repayment tracking with friends","Optional AI-assisted transaction entry"],"offers":{"@type":"Offer","price":0,"priceCurrency":"INR","url":"https://owlsync.in/#download"}}]}</script>
+<link rel="icon" href="owl.svg" type="image/svg+xml" sizes="any">
+<link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
 <script>try{if(localStorage.getItem("owlsync-site-theme")==="blue")document.documentElement.dataset.theme="blue"}catch(e){}</script>
 <link rel="preload" href="fonts/Kurale-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -17,14 +36,16 @@
 <link rel="stylesheet" href="product-demo.css">
 <link rel="stylesheet" href="split.css">
 <link rel="stylesheet" href="analytics.css">
+<link rel="stylesheet" href="motion.css">
 <style>
-.split-showcase{padding:clamp(34px,5vw,70px) 0;scroll-margin-top:84px}.split-showcase .split-feature{margin-top:0}.split-shortcut{color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:4px}.split-showcase .split-benefits{margin-bottom:16px}.split-showcase .split-note{margin-top:12px}.split-showcase .split-cta{display:inline-flex;align-items:center;gap:6px;color:var(--green);font-weight:700;margin-top:18px}.nav-links .split-nav{color:var(--green);font-weight:750}@media(min-width:761px) and (max-width:1020px){.nav-links{gap:12px;font-size:13px}}
+.footer>div{min-width:0;max-width:100%;flex-wrap:wrap;align-items:center}.split-showcase .split-copy h2{font-family:Kurale,Georgia,serif;font-weight:400;line-height:1.15;letter-spacing:-.035em;font-size:clamp(1.9rem,3.3vw,2.6rem);margin:10px 0 12px}.split-showcase{padding:clamp(34px,5vw,70px) 0;scroll-margin-top:84px}.split-showcase .split-feature{margin-top:0}.split-shortcut{color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:4px}.split-showcase .split-benefits{margin-bottom:16px}.split-showcase .split-note{margin-top:12px}.split-showcase .split-cta{display:inline-flex;align-items:center;gap:6px;color:var(--green);font-weight:700;margin-top:18px}.nav-links .split-nav{color:var(--green);font-weight:750}@media(min-width:761px) and (max-width:1020px){.nav-links{gap:12px;font-size:13px}}
 </style>
+<noscript><style>@media(max-width:760px){.nav{height:auto;flex-wrap:wrap;padding:10px 0}.nav-controls{display:none}.nav-links{display:flex;position:static;width:100%;flex-direction:row;flex-wrap:wrap;box-shadow:none;background:transparent;gap:10px;padding:8px 0;border:0}.nav-links>a{padding:4px 0}.header{position:static}}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="header"><nav class="wrap nav" aria-label="Main navigation">
-<a href="#" class="brand"><img src="owl.svg" alt="" width="40" height="40"><span>OwlSync<small>REPLAY</small></span></a>
+<a href="./" class="brand" aria-label="OwlSync home"><img src="owl.svg" alt="" width="40" height="40"><span>OwlSync<small>REPLAY</small></span></a>
 <div class="nav-controls"><div class="theme-switch" role="group" aria-label="Choose website color theme">
 <button type="button" class="theme-option" data-site-theme="green" aria-pressed="true" aria-label="Green theme"><i></i><span>Green</span></button>
 <button type="button" class="theme-option" data-site-theme="blue" aria-pressed="false" aria-label="Blue theme"><i></i><span>Blue</span></button></div>
@@ -35,11 +56,11 @@
 <section class="hero wrap">
 <div class="hero-text"><span class="eyebrow badge"><span class="pulse"></span> Android expense tracking</span>
 <h1>See where your <br><span>money goes.</span></h1>
-<p class="lead">Track everyday payments, understand your spending and <a class="split-shortcut" href="#split">split bills with friends</a>. OwlSync helps you see where your money goes, from the first payment to the last day of the month.</p>
+<p class="lead">OwlSync is an Android expense tracker for India. Track supported bank and UPI payment alerts with your permission, scan receipts, set budgets and <a class="split-shortcut" href="#split">split bills with friends</a>.</p>
 <div class="actions"><a class="button" href="#download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>Get OwlSync for Android</a><a class="secondary" href="#demo">Try the interactive demo</a></div>
 <div class="micro"><span>₹ Designed for India</span><span>Review before saving</span><span>Privacy-minded</span></div>
 </div>
-<div class="hero-art" aria-label="Illustrative app dashboard with example spending and income">
+<div class="hero-art" role="img" aria-label="Illustrative app dashboard with example spending and income">
 <div class="halo"></div>
 <div class="hero-orbits" aria-hidden="true">
   <div class="orbit-tilt orbit-plane-a"><div class="orbit-track"><span class="orbit-particle lime-sphere"></span><span class="orbit-particle peach-sphere"></span></div></div>
@@ -65,7 +86,7 @@
 <article class="feature split-feature">
   <div class="feature-text split-copy">
     <span class="eyebrow">OwlSync Split</span>
-    <h3>Split bills. Stay in sync.</h3>
+    <h2>Split bills. Stay in sync.</h2>
     <p>From dinners to trips and household bills, connect with friends and see everyone’s share in one place.</p>
     <ul class="split-benefits">
       <li><i aria-hidden="true">✓</i><span><strong>Connect with friends.</strong> Invite other OwlSync users by ID or QR code and create shared groups.</span></li>
@@ -107,7 +128,7 @@
 <div class="demo-foot">This demo uses fictional transactions and resets when you reload. Your real payments stay untouched.</div>
 </div></section>
 <section class="section wrap" id="how">
-<div class="section-head"><span class="eyebrow">One ledger. Four ways to capture.</span><h2>Every payment has a story.</h2><p>Whichever way you pay, OwlSync helps you turn the details into a transaction. Choose the method that works for you.</p></div>
+<div class="section-head"><span class="eyebrow">One ledger. Four ways to capture.</span><h2>Every payment has a story.</h2><p>Track UPI, card, bank and cash payments in one place. Import supported SMS alerts, scan payment screenshots or add an expense yourself.</p></div>
 <div class="steps capture-grid">
 <article class="capture-card"><div class="capture-top"><span class="step-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H9l-5 4V4Z M8 8h8m-8 4h5"/></svg></span><span class="tag">SMS edition · Permission required</span></div><h3>Automatic SMS sync</h3><p>Opt in to supported bank and UPI transaction alerts in the SMS-enabled edition. It can recognize transaction amounts and directions to help maintain your ledger without retyping each payment.</p><div class="capture-example"><span class="capture-label">Illustrative detection</span><div class="capture-flow"><span class="capture-glyph">✓</span><div><strong>Bank payment recognized</strong><small>₹850 · Credited · Example</small></div><b>Sync</b></div></div><p class="capture-note">Automatic SMS import requires permission and a compatible Android device. If installation is blocked, choose the Manual edition.</p></article>
 <article class="capture-card"><div class="capture-top"><span class="step-icon"><svg viewBox="0 0 24 24"><path d="M4 8V4h4m8 0h4v4m0 8v4h-4m-8 0H4v-4"/><rect x="7" y="7" width="10" height="10" rx="2"/><path d="m7 14 4-4 6 6"/></svg></span><span class="tag">Both editions</span></div><h3>Share a payment screenshot</h3><p>Share or import a payment receipt image. On-device OCR reads transaction details and presents an editable review so you can correct uncertain fields before saving.</p><div class="capture-example"><span class="capture-label">Illustrative receipt import</span><div class="capture-flow"><span class="capture-glyph receipt-glyph">▤</span><div><strong>Paid ₹450</strong><small>Receipt details · Edit and review</small></div><b>Review</b></div></div><p class="capture-note">Recognition depends on image quality and receipt format. Review the amount, date and payment direction.</p></article>
@@ -205,11 +226,14 @@
 </div></section>
 
 <section class="section wrap faq" id="faq"><div><span class="eyebrow">Good to know</span><h2>Questions?<br>Here’s the detail.</h2></div><div class="faq-list">
+<details><summary>How does automatic expense tracking work in India?</summary><p>In the SMS edition, allow payment SMS access if you want to import supported bank and UPI transaction alerts. The app uses the alerts to recognize payment details for your ledger. You can also <a href="#how" style="text-decoration:underline">choose manual entry or receipt import</a> if you prefer.</p></details>
+<details><summary>Can I split expenses with friends?</summary><p>Yes. Connect with other OwlSync users, create a group and record shared bills using equal, percentage or custom amounts. <a href="#split" style="text-decoration:underline">Explore OwlSync Split</a> to understand how repayments and shared balances work. OwlSync does not transfer money.</p></details>
+<details><summary>Is OwlSync free to download?</summary><p>Yes. Both Android editions are available for free direct download from this website. <a href="#download" style="text-decoration:underline">Choose your download</a> and review the installation guidance.</p></details>
 <details><summary>Does OwlSync move money?</summary><p>No. OwlSync records and analyzes transactions; it doesn't make payments, access bank balances directly, or initiate transfers.</p></details>
 <details><summary>Does it work without automatic SMS access?</summary><p>Yes. The Manual edition supports pasting payment SMS text, sharing receipts and adding transactions manually. It can also use opt-in notification access for supported future transaction alerts, where Android permits. It does not import an SMS inbox.</p></details>
 <details><summary>Will it support every bank message and screenshot?</summary><p>Payment formats vary. Missing or uncertain details may need manual correction. Always review an imported payment before saving.</p></details>
 <details><summary>What if my data appears twice?</summary><p>OwlSync uses transaction identifiers and duplicate checks where available, but different recording sources can represent the same payment. Review duplicate warnings and reconcile your records.</p></details>
 <details><summary>Is the Android app available on Google Play?</summary><p>Not yet. The app is available for direct Android download. Full automatic SMS sync depends on the platform's permissions and review process.</p></details></div></section>
 </main>
-<footer><div class="wrap footer"><a class="brand" href="#"><img src="owl.svg" width="38" height="38" alt=""><span>OwlSync<small>REPLAY</small></span></a><p>See where your money goes.<br><small>© 2027 OwlSync</small></p><div><a href="#features">Features</a><a href="#split">Split bills</a><a href="#privacy">Privacy &amp; security</a><a href="privacy.html">Privacy policy</a><a href="account-deletion.html">Delete account</a><a href="#download">Download</a><button type="button" class="analytics-manage" id="analytics-manage" aria-controls="analytics-consent" aria-expanded="false" hidden>Analytics preferences</button></div></div></footer>
-<script>document.querySelectorAll('a[href="#sms-install"],a[href="#manual-install"]').forEach(a=>a.addEventListener("click",()=>{const d=document.querySelector(a.getAttribute("href"));if(d)d.open=true;}));if(location.hash==="#sms-install"||location.hash==="#manual-install"){const d=document.querySelector(location.hash);if(d)d.open=true;}</script><script src="app.js"></script><script src="theme.js"></script><script src="product-demo.js"></script><aside class="analytics-consent" id="analytics-consent" role="region" aria-labelledby="analytics-title" hidden><h2 id="analytics-title">Optional usage analytics</h2><p>Help us improve OwlSync by sharing website visits and download clicks. We never send your financial records or contact details. <a href="#privacy">Privacy details</a></p><div class="analytics-actions"><button type="button" id="analytics-allow">Allow analytics</button><button type="button" id="analytics-decline">No thanks</button></div></aside><script src="analytics.js" defer></script></body></html>
+<footer><div class="wrap footer"><a class="brand" href="./" aria-label="OwlSync home"><img src="owl.svg" width="38" height="38" alt=""><span>OwlSync<small>REPLAY</small></span></a><p>See where your money goes.<br><small>© 2027 OwlSync</small></p><div><a href="#features">Features</a><a href="#split">Split bills</a><a href="#privacy">Privacy &amp; security</a><a href="privacy.html">Privacy policy</a><a href="account-deletion.html">Delete account</a><a href="#download">Download</a><a href="#faq">FAQ</a><button type="button" class="analytics-manage" id="analytics-manage" aria-controls="analytics-consent" aria-expanded="false" hidden>Analytics preferences</button></div></div></footer>
+<script>document.querySelectorAll('a[href="#sms-install"],a[href="#manual-install"]').forEach(a=>a.addEventListener("click",()=>{const d=document.querySelector(a.getAttribute("href"));if(d)d.open=true;}));if(location.hash==="#sms-install"||location.hash==="#manual-install"){const d=document.querySelector(location.hash);if(d)d.open=true;}</script><script src="app.js"></script><script src="theme.js"></script><script src="product-demo.js"></script><aside class="analytics-consent" id="analytics-consent" role="region" aria-labelledby="analytics-title" hidden><h2 id="analytics-title">Optional usage analytics</h2><p>Help us improve OwlSync by sharing website visits and download clicks. We never send your financial records or contact details. <a href="#privacy">Privacy details</a></p><div class="analytics-actions"><button type="button" id="analytics-allow">Allow analytics</button><button type="button" id="analytics-decline">No thanks</button></div></aside><script src="analytics.js" defer></script><script src="motion.js" defer></script></body></html>
