@@ -69,3 +69,21 @@ h2{font-family:Kurale,Georgia,serif;font-weight:400;letter-spacing:-.04em;line-h
   .nav-controls .theme-switch .theme-option[aria-pressed="true"] i{box-shadow:0 0 0 1px var(--bg,#101b15),0 0 0 2.5px var(--swatch),0 0 6px 2px var(--swatch-glow)}
   .nav-controls .theme-switch .theme-option:focus-visible{outline-offset:-6px}
 }
+
+/* Capsule picker: contiguous color halves, with a non-color active indicator. */
+.nav-controls .theme-switch,[data-theme="blue"] .nav-controls .theme-switch{position:relative;isolation:isolate;gap:0;padding:0;height:44px;border:0;background:transparent}
+.nav-controls .theme-switch::before,[data-theme="blue"] .nav-controls .theme-switch::before{content:none}
+.nav-controls .theme-switch .theme-option{position:relative;isolation:isolate;width:40px;min-width:40px;height:44px;min-height:44px;flex:none;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+.nav-controls .theme-switch .theme-option::before{content:"";position:absolute;z-index:-1;inset:5px 0;background:var(--swatch);pointer-events:none}
+.nav-controls .theme-switch .theme-option[data-site-theme="green"]::before{border-radius:999px 0 0 999px}
+.nav-controls .theme-switch .theme-option[data-site-theme="blue"]::before{border-radius:0 999px 999px 0}
+.nav-controls .theme-switch .theme-option i{display:none;width:17px;height:17px;background:#071225;border-radius:50%;box-shadow:none;position:relative;pointer-events:none}
+.nav-controls .theme-switch .theme-option[aria-pressed="true"] i{display:block;box-shadow:none}
+.nav-controls .theme-switch .theme-option[aria-pressed="true"] i::after{content:"";position:absolute;width:5px;height:9px;left:6px;top:2px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg);box-sizing:border-box}
+.nav-controls .theme-switch .theme-option:focus-visible{outline:2px solid #cfb8ff;outline-offset:-3px;border-radius:999px;z-index:1}
+@media(max-width:760px){
+  .nav-controls .theme-switch .theme-option{width:38px;min-width:38px}
+  .nav-controls .theme-switch .theme-option::before{inset:5px 0}
+  .nav-controls .theme-switch .theme-option i{width:15px;height:15px}
+  .nav-controls .theme-switch .theme-option[aria-pressed="true"] i::after{left:5px;top:1px}
+}
