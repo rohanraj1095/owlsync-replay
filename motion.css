@@ -1,11 +1,21 @@
-/* OwlSync motion: progressive, single-pass and independent of content visibility. */
+/* OwlSync motion: progressive reveal, subtle depth, and reading progress. */
 @media (prefers-reduced-motion: no-preference) {
   .hero-text .eyebrow { animation: owl-arrive .55s cubic-bezier(.2,.7,.3,1) both; }
   .hero-text h1 { animation: owl-arrive .65s .06s cubic-bezier(.2,.7,.3,1) both; }
   .hero-text .lead { animation: owl-arrive .65s .13s cubic-bezier(.2,.7,.3,1) both; }
   .hero-text .actions { animation: owl-arrive .65s .21s cubic-bezier(.2,.7,.3,1) both; }
-  .owl-reveal { animation: owl-arrive .55s cubic-bezier(.2,.7,.3,1) both; }
   @keyframes owl-arrive { from { transform: translateY(7px); } to { transform: translateY(0); } }
+  /* An observer adds this class only as a target enters the viewport. No pre-hiding. */
+  .owl-scroll-reveal { animation: owl-scroll-in .64s cubic-bezier(.16,.75,.26,1) var(--owl-stagger,0ms) both; }
+  @keyframes owl-scroll-in {
+    from { opacity: .76; translate: 0 22px; }
+    to { opacity: 1; translate: 0 0; }
+  }
+  .owl-scroll-reveal:focus-within { animation: none; opacity: 1; translate: none; }
+  .owl-scroll-progress { position:absolute;z-index:2;left:0;right:0;bottom:0;height:3px;pointer-events:none;overflow:hidden; }
+  .owl-scroll-progress::after { content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--green,#baf88a),#e5f5b0);transform-origin:left;transform:scaleX(var(--owl-progress,0));border-radius:0 3px 3px 0; }
+  [data-theme="blue"] .owl-scroll-progress::after { background:linear-gradient(90deg,var(--primary,#71cdfd),var(--primary-2,#a9d8ff)); }
+  .hero-art .halo { translate:0 var(--owl-parallax,0px); }
   .actions a, .download-button, .capture-card, .essentials-grid article, .feature .mini-panel {
     transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
   }
@@ -16,8 +26,20 @@
       transform: translateY(-3px); box-shadow: 0 10px 24px #050a0740;
     }
   }
+  @media (max-width:760px) {
+    @keyframes owl-scroll-in { from { opacity:.82;translate:0 16px; } to { opacity:1;translate:0 0; } }
+    .owl-scroll-reveal { animation-duration:.56s; }
+    .owl-scroll-progress { height:2px; }
+  }
 }
-@media (prefers-reduced-motion: reduce) {
+/* Some browsers don't implement reduced-data. Keep enhancement available there
+   without requiring a network connection, while respecting implementations that do. */
+@supports not (selector(:focus-visible)) {
+  .owl-scroll-reveal:focus-within { animation:none; opacity:1; translate:none; }
+}
+@media (prefers-reduced-motion: reduce), (prefers-reduced-data: reduce) {
   html { scroll-behavior: auto !important; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
+  .owl-scroll-progress { display:none !important; }
+  .hero-art .halo { translate:none !important; }
 }
