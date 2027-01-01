@@ -5,7 +5,7 @@
 <title>OwlSync Replay | See where your money goes.</title>
 <meta name="description" content="OwlSync Replay helps you turn bank alerts and payment receipts into a clear picture of your spending, with powerful analytics, shared expense tracking and optional AI.">
 <meta name="theme-color" content="#101d17"><meta property="og:title" content="OwlSync Replay — See where your money goes.">
-<meta property="og:description" content="An Android expense tracker designed around the way you actually pay.">
+<meta property="og:description" content="Track your expenses, split bills with friends and understand your spending with OwlSync for Android.">
 <link rel="icon" href="owl.svg" type="image/svg+xml">
 <script>try{if(localStorage.getItem("owlsync-site-theme")==="blue")document.documentElement.dataset.theme="blue"}catch(e){}</script>
 <link rel="preload" href="fonts/Kurale-Regular.ttf" as="font" type="font/ttf" crossorigin>
@@ -16,6 +16,9 @@
 <link rel="stylesheet" href="downloads.css">
 <link rel="stylesheet" href="product-demo.css">
 <link rel="stylesheet" href="split.css">
+<style>
+.split-showcase{padding:clamp(34px,5vw,70px) 0;scroll-margin-top:84px}.split-showcase .split-feature{margin-top:0}.split-shortcut{color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:4px}.split-showcase .split-benefits{margin-bottom:16px}.split-showcase .split-note{margin-top:12px}.split-showcase .split-cta{display:inline-flex;align-items:center;gap:6px;color:var(--green);font-weight:700;margin-top:18px}.nav-links .split-nav{color:var(--green);font-weight:750}@media(min-width:761px) and (max-width:1020px){.nav-links{gap:12px;font-size:13px}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,13 +28,13 @@
 <button type="button" class="theme-option" data-site-theme="green" aria-pressed="true" aria-label="Green theme"><i></i><span>Green</span></button>
 <button type="button" class="theme-option" data-site-theme="blue" aria-pressed="false" aria-label="Blue theme"><i></i><span>Blue</span></button></div>
 <button id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><i></i><i></i><i></i></button></div>
-<div id="nav-links" class="nav-links"><a href="#how">How it works</a><a href="#features">Features</a><a href="#demo">Demo</a><a href="#privacy">Privacy &amp; security</a><a href="#download" class="button small">Get the app</a></div>
+<div id="nav-links" class="nav-links"><a href="#how">How it works</a><a href="#features">Features</a><a href="#split" class="split-nav">Split bills</a><a href="#demo">Demo</a><a href="#privacy">Privacy &amp; security</a><a href="#download" class="button small">Get the app</a></div>
 </nav></header>
 <main id="main">
 <section class="hero wrap">
 <div class="hero-text"><span class="eyebrow badge"><span class="pulse"></span> Android expense tracking</span>
 <h1>See where your <br><span>money goes.</span></h1>
-<p class="lead">From the first payment to the last day of the month. OwlSync Replay turns everyday transactions into a living story you can understand, explore and act on.</p>
+<p class="lead">Track everyday payments, understand your spending and <a class="split-shortcut" href="#split">split bills with friends</a>. OwlSync helps you see where your money goes, from the first payment to the last day of the month.</p>
 <div class="actions"><a class="button" href="#download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>Get OwlSync for Android</a><a class="secondary" href="#demo">Try the interactive demo</a></div>
 <div class="micro"><span>₹ Designed for India</span><span>Review before saving</span><span>Privacy-minded</span></div>
 </div>
@@ -57,6 +60,33 @@
 <span class="mock-label">Illustrative app preview · sample data</span>
 </div></section>
 <section class="trust-strip"><div class="wrap strip-grid"><div><strong>Capture.</strong><span>Bank alerts, messages and receipts</span></div><div><strong>Understand.</strong><span>Personal spending and income</span></div><div><strong>Reflect.</strong><span>Replay your month and plan ahead</span></div></div></section>
+<section class="wrap split-showcase" id="split" aria-label="OwlSync Split">
+<article class="feature split-feature">
+  <div class="feature-text split-copy">
+    <span class="eyebrow">OwlSync Split</span>
+    <h3>Split bills. Stay in sync.</h3>
+    <p>From dinners to trips and household bills, connect with friends and see everyone’s share in one place.</p>
+    <ul class="split-benefits">
+      <li><i aria-hidden="true">✓</i><span><strong>Connect with friends.</strong> Invite other OwlSync users by ID or QR code and create shared groups.</span></li>
+      <li><i aria-hidden="true">✓</i><span><strong>Split your way.</strong> Choose an existing transaction or add a shared bill; divide equally, by percentage or by custom amounts.</span></li>
+      <li><i aria-hidden="true">✓</i><span><strong>Track balances and repayments.</strong> See who owes whom, confirm repayments and keep shared balances synchronized in real time.</span></li>
+    </ul>
+    <p class="split-note">OwlSync Split records shared costs and repayments. It does not transfer money, access a friend's bank messages or share your personal transaction history.</p>
+    <a class="split-cta" href="#download">Get OwlSync for Android <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="mini-panel split-example" aria-label="Illustrative shared dinner split with three participants">
+    <div class="mini-top"><span>SHARED EXPENSE</span><span>EXAMPLE</span></div>
+    <div class="split-expense"><span class="split-dinner-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18M17 3c-2 3-3 6-3 10h5M19 3v18"/></svg></span><div><span class="split-group">Weekend group · Dinner</span><strong>₹900</strong><small>Paid by you · 3 equal shares</small></div></div>
+    <div class="split-rows">
+      <div><span class="split-person">Y</span><div><strong>You</strong><small>Your share</small></div><b>₹300</b></div>
+      <div><span class="split-person split-person-violet">A</span><div><strong>Friend A</strong><small class="split-status settled">Repayment confirmed</small></div><b>₹300</b></div>
+      <div><span class="split-person split-person-peach">B</span><div><strong>Friend B</strong><small class="split-status outstanding">Outstanding</small></div><b>₹300</b></div>
+    </div>
+    <div class="split-total"><span>Remaining to collect</span><strong>₹300</strong></div>
+    <div class="split-caption">Illustrative figures. Repayments are made separately.</div>
+  </div>
+</article>
+</section>
 <section class="section wrap product-demo" id="demo">
 <div class="section-head demo-head"><span class="eyebrow">Try the product</span><h2>Meet your money,<br>without sharing yours.</h2><p>Explore a small fictional ledger. Choose a sample capture path, review the transaction, and watch the balance, categories and payment history respond.</p><span class="demo-disclaimer"><span aria-hidden="true">◉</span> Example data only · No real payment, SMS access, OCR or AI requests</span></div>
 <div class="demo-shell"><div class="demo-header"><div class="demo-brand"><img src="owl.svg" alt="" width="41" height="41"><div><strong>OwlSync Demo</strong><small>Interactive preview · Fictional month</small></div></div><span class="demo-badge">Sandbox</span><button id="demo-reset" type="button" class="demo-reset">Reset demo</button></div>
@@ -91,30 +121,6 @@
 <article class="feature ai"><div class="feature-text"><span class="eyebrow">Owl AI</span><h3>Your ledger, in conversation.</h3><p>Ask questions about recorded income and spending, or describe an expense in your own words. Review AI-assisted entries and insights before acting.</p></div><div class="mini-panel ai-demo"><div class="mini-top"><span class="ai-title"><img src="owl.svg" alt="">OWL AI</span><span>EXAMPLE</span></div><div class="bubble human">₹500 on groceries today</div><div class="bubble bot"><b>Ready to review</b><span>₹500 · Expense · Groceries</span><div class="confirm-chip">Review transaction</div></div><div class="bubble human">How much did I spend this week?</div><div class="bubble bot"><b>₹2,340</b><span>Illustrative response from your ledger.</span></div></div></article>
 <article class="feature life"><div class="feature-text"><span class="eyebrow">Life</span><h3>Money connected to moments.</h3><p>Organize spending around personal milestones, capture reflections and revisit your month with a recap. Your transactions are more than numbers.</p></div><div class="mini-panel life-demo"><div class="mini-top"><span>LIFE EVENTS</span><span>EXAMPLE</span></div><div class="life-rows"><div><span class="life-icon">☀</span><div><b>Weekend trip</b><small>Travel · 4 entries</small></div><strong>₹3,450</strong></div><div><span class="life-icon lavender">⌂</span><div><b>New home setup</b><small>Personal · 2 entries</small></div><strong>₹2,180</strong></div><div><span class="life-icon peach">◉</span><div><b>Birthday dinner</b><small>Celebration · 1 entry</small></div><strong>₹900</strong></div></div><div class="recap">Your month. Your money story.<span>Monthly recap</span></div></div></article>
 </div>
-<article class="feature split-feature" id="split">
-  <div class="feature-text split-copy">
-    <span class="eyebrow">OwlSync Split</span>
-    <h3>Shared costs, without the confusion.</h3>
-    <p>From dinners to trips to household bills, keep shared expenses organized in one place.</p>
-    <ul class="split-benefits">
-      <li><i aria-hidden="true">✓</i><span><strong>Connect by OwlSync ID.</strong> Find friends who use OwlSync and manage your shared expenses together.</span></li>
-      <li><i aria-hidden="true">✓</i><span><strong>Split with friends or groups.</strong> See each person's share of the costs that belong to the split.</span></li>
-      <li><i aria-hidden="true">✓</i><span><strong>Record and confirm repayments.</strong> Keep track of what's outstanding and what has been settled.</span></li>
-    </ul>
-    <p class="split-note">OwlSync Split records shared costs and repayments. It does not transfer money, access a friend's bank messages or share your personal transaction history.</p>
-  </div>
-  <div class="mini-panel split-example" aria-label="Illustrative shared dinner split with three participants">
-    <div class="mini-top"><span>SHARED EXPENSE</span><span>EXAMPLE</span></div>
-    <div class="split-expense"><span class="split-dinner-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18M17 3c-2 3-3 6-3 10h5M19 3v18"/></svg></span><div><span class="split-group">Weekend group · Dinner</span><strong>₹900</strong><small>Paid by you · 3 equal shares</small></div></div>
-    <div class="split-rows">
-      <div><span class="split-person">Y</span><div><strong>You</strong><small>Your share</small></div><b>₹300</b></div>
-      <div><span class="split-person split-person-violet">A</span><div><strong>Friend A</strong><small class="split-status settled">Repayment confirmed</small></div><b>₹300</b></div>
-      <div><span class="split-person split-person-peach">B</span><div><strong>Friend B</strong><small class="split-status outstanding">Outstanding</small></div><b>₹300</b></div>
-    </div>
-    <div class="split-total"><span>Remaining to collect</span><strong>₹300</strong></div>
-    <div class="split-caption">Illustrative figures. Repayments are made separately.</div>
-  </div>
-</article>
 <div class="more-features"><div class="section-head"><span class="eyebrow">The essentials, too</span><h2>Small details. Big clarity.</h2></div><div class="essentials-grid">
 <article><span>₹</span><h3>Monthly budget</h3><p>Set a spending plan and check your recorded progress at a glance.</p></article>
 <article><span>⌕</span><h3>Find any payment</h3><p>Search, filter, inspect and bookmark transactions in your ledger.</p></article>
@@ -205,5 +211,5 @@
 <details><summary>What if my data appears twice?</summary><p>OwlSync uses transaction identifiers and duplicate checks where available, but different recording sources can represent the same payment. Review duplicate warnings and reconcile your records.</p></details>
 <details><summary>Is the Android app available on Google Play?</summary><p>Not yet. The app is available for direct Android download. Full automatic SMS sync depends on the platform's permissions and review process.</p></details></div></section>
 </main>
-<footer><div class="wrap footer"><a class="brand" href="#"><img src="owl.svg" width="38" height="38" alt=""><span>OwlSync<small>REPLAY</small></span></a><p>See where your money goes.<br><small>© 2026 OwlSync Replay · Independent Android project</small></p><div><a href="#features">Features</a><a href="#privacy">Privacy &amp; security</a><a href="#download">Download</a></div></div></footer>
+<footer><div class="wrap footer"><a class="brand" href="#"><img src="owl.svg" width="38" height="38" alt=""><span>OwlSync<small>REPLAY</small></span></a><p>See where your money goes.<br><small>© 2026 OwlSync Replay · Independent Android project</small></p><div><a href="#features">Features</a><a href="#split">Split bills</a><a href="#privacy">Privacy &amp; security</a><a href="#download">Download</a></div></div></footer>
 <script src="app.js"></script><script src="theme.js"></script><script src="product-demo.js"></script></body></html>
