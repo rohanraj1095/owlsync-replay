@@ -49,3 +49,12 @@ h2{font-family:Kurale,Georgia,serif;font-weight:400;letter-spacing:-.04em;line-h
 .ai-capture>small{color:#cfc0ea;font-size:11px}
 @media(max-width:760px){.capture-grid{grid-template-columns:1fr;gap:14px}.capture-grid .capture-card{padding:21px}.capture-card h3{font-size:27px}.capture-top{margin-bottom:10px}.capture-example{padding:13px}.capture-flow{gap:9px;padding:10px}.capture-glyph{width:32px;height:32px}.capture-top .tag{font-size:11px}}
 @media(max-width:360px){.capture-grid .capture-card{padding:17px}.capture-flow strong{font-size:13px}.capture-flow small{font-size:11px}.draft-review{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Compact, accessible color-only theme selector. Existing theme state and palette stay unchanged. */
+.nav-controls .theme-switch{gap:0;padding:2px;border-radius:999px}
+.nav-controls .theme-switch .theme-option{--swatch:#c7f78f;--swatch-glow:#c7f78f55;box-sizing:border-box;display:grid;place-items:center;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border-radius:50%;background:transparent;box-shadow:none;flex:none;touch-action:manipulation}
+.nav-controls .theme-switch .theme-option[data-site-theme="blue"]{--swatch:#4a8dff;--swatch-glow:#4a8dff55}
+.nav-controls .theme-switch .theme-option i{width:19px;height:19px;background:var(--swatch);border-radius:50%;box-shadow:none;display:block}
+.nav-controls .theme-switch .theme-option[aria-pressed="true"]{background:transparent;box-shadow:none}
+.nav-controls .theme-switch .theme-option[aria-pressed="true"] i{box-shadow:0 0 0 2px var(--bg,#101b15),0 0 0 3.5px var(--swatch),0 0 10px 4px var(--swatch-glow)}
+.nav-controls .theme-switch .theme-option:focus-visible{outline:2px solid #cfb8ff;outline-offset:-4px}
