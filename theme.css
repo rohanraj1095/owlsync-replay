@@ -87,3 +87,14 @@ h2{font-family:Kurale,Georgia,serif;font-weight:400;letter-spacing:-.04em;line-h
   .nav-controls .theme-switch .theme-option i{width:15px;height:15px}
   .nav-controls .theme-switch .theme-option[aria-pressed="true"] i::after{left:5px;top:1px}
 }
+
+/* Mobile: smaller visible capsule, keeping the full 38x44px targets. */
+@media(max-width:760px){
+  .nav-controls .theme-switch .theme-option::before{inset:9px 0}
+  .nav-controls .theme-switch .theme-option[data-site-theme="green"]::before{left:10px}
+  .nav-controls .theme-switch .theme-option[data-site-theme="blue"]::before{right:10px}
+  .nav-controls .theme-switch .theme-option i{width:13px;height:13px}
+  .nav-controls .theme-switch .theme-option[data-site-theme="green"] i{transform:translateX(5px)}
+  .nav-controls .theme-switch .theme-option[data-site-theme="blue"] i{transform:translateX(-5px)}
+  .nav-controls .theme-switch .theme-option[aria-pressed="true"] i::after{width:4px;height:7px;left:4.5px;top:2px}
+}
