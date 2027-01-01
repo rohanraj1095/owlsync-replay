@@ -58,3 +58,14 @@ h2{font-family:Kurale,Georgia,serif;font-weight:400;letter-spacing:-.04em;line-h
 .nav-controls .theme-switch .theme-option[aria-pressed="true"]{background:transparent;box-shadow:none}
 .nav-controls .theme-switch .theme-option[aria-pressed="true"] i{box-shadow:0 0 0 2px var(--bg,#101b15),0 0 0 3.5px var(--swatch),0 0 10px 4px var(--swatch-glow)}
 .nav-controls .theme-switch .theme-option:focus-visible{outline:2px solid #cfb8ff;outline-offset:-4px}
+
+/* Smaller mobile-only visual pill, with larger invisible touch areas. */
+@media (max-width:760px){
+  .nav-controls .theme-switch,[data-theme="blue"] .nav-controls .theme-switch{position:relative;isolation:isolate;gap:0;padding:0;height:44px;border:0;background:transparent}
+  .nav-controls .theme-switch::before{content:"";position:absolute;z-index:-1;inset:5px 0;box-sizing:border-box;border:1px solid #42604a;border-radius:999px;background:#192b20;pointer-events:none}
+  [data-theme="blue"] .nav-controls .theme-switch::before{background:var(--surface);border-color:var(--line-strong)}
+  .nav-controls .theme-switch .theme-option{width:38px;min-width:38px;height:44px;min-height:44px}
+  .nav-controls .theme-switch .theme-option i{width:12px;height:12px}
+  .nav-controls .theme-switch .theme-option[aria-pressed="true"] i{box-shadow:0 0 0 1px var(--bg,#101b15),0 0 0 2.5px var(--swatch),0 0 6px 2px var(--swatch-glow)}
+  .nav-controls .theme-switch .theme-option:focus-visible{outline-offset:-6px}
+}
